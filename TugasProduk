@@ -1,0 +1,10 @@
+<?php
+$nama_produk = "Buku PHP untuk Pemula";
+$harga_produk = 120000;
+$diskon = 0.1;
+$harga_setelah_diskon =  $harga_produk - ($harga_produk * $diskon);
+
+echo "<h2>$nama_produk<h/2>";
+echo "<p>$harga_produk</p>";
+echo $harga_setelah_diskon;
+?>
